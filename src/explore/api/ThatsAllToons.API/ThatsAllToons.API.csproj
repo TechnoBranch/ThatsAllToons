@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>ThatsAllToons.API</RootNamespace>
+    <Version>1.0.0</Version>
+    <Authors>ThatsAllToons</Authors>
+    <Company>ThatsAllToons</Company>
+    <Product>ThatsAllToons API</Product>
+    <Description>Web API for ThatsAllToons Toon format converter</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="8.0.0" />
+    <PackageReference Include="Swashbuckle.AspNetCore" Version="6.5.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\..\sdk\dotnet\ThatsAllToons\ThatsAllToons.csproj" />
+  </ItemGroup>
+
+</Project>
+

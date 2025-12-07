@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFrameworks>net8.0;net9.0;net10.0</TargetFrameworks>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    
+    <!-- Package metadata -->
+    <PackageId>ThatsAllToons</PackageId>
+    <Version>1.0.0</Version>
+    <Authors>Technobranch Team</Authors>
+    <Description>Multi-platform Toon format converter SDK</Description>
+    <PackageProjectUrl>https://github.com/yourusername/ThatsAllToons</PackageProjectUrl>
+    <PackageLicenseExpression>Apache-2.0</PackageLicenseExpression>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="../../../engine/ThatsAllToons.Core/ThatsAllToons.Core.csproj" />
+  </ItemGroup>
+
+</Project>
+
